@@ -19,6 +19,9 @@ authors:
 author_notes: []
 note: 'Corresponding Author'
 
+date: '2026-12-02'
+publishDate: '2026-12-02T03:24:00+08:00'
+
 # Publication type.
 # A single CSL publication type but formatted as a YAML list (for Hugo requirements).
 publication_types:
